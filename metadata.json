@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Halima Sa'adiya Foundation NGO MVP",
+  "description": "A comprehensive NGO management system for the Halima Sa'adiya Foundation, featuring donor tracking, project management, beneficiary records, and AI-powered impact reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
